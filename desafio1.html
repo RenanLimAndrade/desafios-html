@@ -1,0 +1,132 @@
+<html>
+    <head>
+        <title> Primeiro desafio de HTML </title>
+    </head>
+
+    <body>
+        <header>
+            <h1 id="inicio"> Conceitos iniciais de HTML </h1>
+            <hr>
+            <h2> Índex:
+                <ol>
+                    <li> <a href="#html"> O que é o HTML? </a></li>
+                    <li> <a href="#estrutura"> Estrutura Básica </a></li>
+                    <li> <a href="#tags"> O que são tags </a><sub><ol> 
+                        <li> <a href="#formatação"> Tags de Formatação </a></li>
+                        <li> <a href="autofechaveis"> Tags "autofechaveis" </a></li>
+                        <li><a href="#listas"> Tags Listas </a></li>
+                    </ol> </sub></li>
+                </ol>
+            </h2> 
+
+        </header>
+
+        <main>
+            <section>
+                <article>   
+                    <h2 id="html"> O Que é o HTML? </h2>
+
+                        <p> Podemos considerar o <abbr title="Hyper Text Markup Language"> HTML </abbr>como uma <i> "linguagem" </i> de programação que é reponsavél por criar,através de tags, toda a estrutura de texto que será visto pelo usuário. Associado ao CSS,é responsável por dar a forma e o estilo da interface do usuário da página ao usuário. </p>
+
+                    <h2 id="estrutura"> Estutura Básica </h2>
+                        <p> Composto por <strong>  três pares de tags </strong> que formam a estrutura básica, no qual serão impelmentadas outras tags dentro de cada parte. Podendo essa tag ser específica ou referencial. São elas:
+           
+                            <pre>
+                                <code>
+                                        <ul>
+                                            <li>  &lt;html&gt; &lt;/html&gt; </li>
+                                            <li>  &lt;head&gt; &lt;/head&gt; </li>
+                                            <li>  &lt;body&gt; &lt;/body&gt; </li>
+                                        </ul>    
+                                
+                                    </code>
+                                </pre>
+                                
+            
+                        </p>
+
+
+                    <h2 id="tags"> O que são as Tags. </h2>
+                        <p> <u> São comando dentro da estrutura que vem entre os símbolos maior e menor (< >) e são responsáveis por estruturar todo o código dentro da página web </u>. Vem normalemente em pares.<br> Essas tags podem ser usadas para referenciar um título, deixar o texto em negrito, inserir uma imagem ou um link e por ai vai. </p>
+
+                    <h3> Tipos de Tags:</h3>
+
+                    <h4 id="formatação"> Tags de formatação </h4>
+                        <p> São tag usadas para realiazem alterações na letra sendo para deixar em itálico e negrito, por exemplo, quanto para fazer ciações e inserir um exemplo de código dentro do texto. Temos como exemplo:
+
+                            <pre>
+                                <code>
+                                    <ul>
+                                        <li>  &lt;i&gt; &lt;/i&gt; </li>
+                                        <li>  &lt;strong&gt; &lt;/strong&gt;</li>
+                                        <li>  &lt;code&gt; &lt;/code&gt; </li>
+                                        <li>  &lt;u&gt; &lt;/u&gt; </li>
+
+                                </code>
+                            </pre>
+                            </ul>
+                            
+                        </p>
+
+
+                    <h4 id="autofechaveis"> Tags "autofechaveis" </h4>
+                        <p> Exixtem algns tipos específicos de tags que <mark> não precisam de uma par para abertura e fechamento</mark>, isso é feito com apenas um tag que já realiza as duas funções. Temos como exemplos dessas tags: imagem ( &lt;html/&gt;), quebra de linha (&lt;br&gt;) e etc. </p>
+
+                    <h4 id="listas"> Tags Lista </h4>
+                        <p> Existem dois tipo de listas possíveis dentro da estrutura do html, sendo elas a lista ordenada e a não ordenada. A diferença É qu uma define uma sequência através de números ou letras e a outra apenas lista estabelecer uma hierarquia ou númeração. Além da declaração da tag das listas, veremos em tópicos a seguir, deve-se declarar os item usando a tag &lt;li&gt; &lt;/li &gt; (list item).
+                        
+                    <h5 > Lista Ordenada </h5>
+                       <p> É declarada através da tag &lt;ol&gt; &lt;/ol&gt; e para declarar os item deve usar a tag de list item. Abaixo temos um exemplo do seu uso: 
+
+                            <pre>
+                                <code>
+
+                                    &lt;ol&gt;
+
+                                    &lt;li&gt; Item 1 &lt;/li&gt;
+                                    &lt;li&gt; Item 2 &lt;/li&gt;
+
+                                    &lt;/ol&gt;
+
+                                </code>
+                            </pre>
+
+                    <h5> Lista Não Ordenada (Unordered List) </h5>
+                        <p> É declarada através da seguinte tag: &lt;ul&gt; &lt;/ul&gt; <br> Os itens a serem declarados dentro da lista devem ser declarados através da tag de list item. Tememos como base o exemplo abaixo: 
+
+                            <pre>
+                                <code>
+
+                                    &lt;ul&gt;
+
+                                        &lt;li&gt; Item 1 &lt;/li&gt;
+                                        &lt;li&gt; Item 2 &lt;/li&gt;
+                                    
+                                    &lt;/ul&gt;
+
+                                </code>
+                            </pre>  
+
+
+                    <h6 style="color: brown;"> OBSERVAÇÃO: </h6>
+                        <p style="color: red;"> Podemos inserir uma lista dentro da outra, mesmo sendo de tipos diferentes, para cirar subdivisões dentro das listas.
+                        </p>
+
+                    <h6> <a href="#inicio"> voltar ao início </a></h6>
+                    <hr>
+
+                </article>
+
+            </section>  
+
+        </main>
+
+        <footer>
+
+            <blockquote> “Programadores e artistas são os únicos profissionais que tem como hobby a própria profissão.” – Rafael Lain </blockquote>
+
+        </footer>
+
+    </body>
+    
+</html>
